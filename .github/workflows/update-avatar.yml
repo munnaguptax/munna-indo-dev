@@ -1,13 +1,10 @@
 name: Update Instagram avatar
-
 on:
   schedule:
     - cron: '17 3 * * *'
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   update-avatar:
     runs-on: ubuntu-latest
@@ -15,30 +12,37 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch current Instagram profile photo
         run: |
-          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
-          html=$(curl -sL -A "$UA" 'https://www.instagram.com/munnagupta.exe/')
-          url=$(printf '%s' "$html" | grep -oE 'property="og:image" content="[^"]+' | head -1 | sed 's/.*content="//' | sed 's/&amp;/\&/g')
-          if [ -z "$url" ]; then
-            url=$(printf '%s' "$html" | grep -oE '"profile_pic_url_hd":"[^"]+' | head -1 | sed 's/.*":"//' | sed 's/\\u0026/\&/g')
-          fi
-          echo "Found: $url"
-          case "$url" in
-            *cdninstagram.com*|*fbcdn.net*) ;;
-            *) echo 'No valid Instagram CDN photo found; keeping existing avatar.'; exit 0 ;;
-          esac
-          curl -sL -A "$UA" "$url" -o avatar-new.jpg
-          size=$(stat -c%s avatar-new.jpg)
-          echo "Downloaded $size bytes"
-          if [ "$size" -lt 3000 ]; then echo 'Image too small; keeping existing avatar.'; rm -f avatar-new.jpg; exit 0; fi
-          mv avatar-new.jpg avatar.jpg
+          python3 - <<'PY'
+          import json, re, urllib.request
+          UA={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36','x-ig-app-id':'936619743392459'}
+          url=None
+          try:
+              req=urllib.request.Request('https://i.instagram.com/api/v1/users/web_profile_info/?username=munnagupta.exe',headers=UA)
+              data=json.load(urllib.request.urlopen(req,timeout=30))
+              user=data['data']['user']
+              url=user.get('profile_pic_url_hd') or user.get('profile_pic_url')
+          except Exception as e:
+              print('api failed',e)
+          if not url:
+              try:
+                  req=urllib.request.Request('https://www.instagram.com/munnagupta.exe/',headers=UA)
+                  html=urllib.request.urlopen(req,timeout=30).read().decode('utf-8','ignore')
+                  m=re.search(r'property="og:image" content="([^"]+)',html)
+                  if m: url=m.group(1).replace('&amp;','&')
+              except Exception as e:
+                  print('html failed',e)
+          print('Found:',url)
+          if url and ('cdninstagram.com' in url or 'fbcdn.net' in url):
+              req=urllib.request.Request(url,headers=UA)
+              img=urllib.request.urlopen(req,timeout=30).read()
+              print('Downloaded',len(img))
+              if len(img)>3000:
+                  open('avatar.jpg','wb').write(img)
+          PY
       - name: Commit if changed
         run: |
+          if [ ! -f avatar.jpg ]; then echo 'No avatar downloaded; keeping existing.'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add avatar.jpg
-          if git diff --cached --quiet; then
-            echo 'Avatar unchanged.'
-          else
-            git commit -m 'Update Instagram profile photo'
-            git push
-          fi
+          if git diff --cached --quiet; then echo 'Avatar unchanged.'; else git commit -m 'Update Instagram profile photo'; git push; fi
