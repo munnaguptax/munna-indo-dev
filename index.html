@@ -4,99 +4,161 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Munna Kumar — munna.indo.dev</title>
-<meta name="description" content="Munna Kumar from Parsa, Saran, Bihar. Builder of Bharat Khabar, runs Shivshakti Flour and Chura Mill. Into web development, domains, home networking and trekking.">
+<meta name="description" content="Munna Kumar from Parsa, Saran, Bihar. Runs Shivshakti Flour and Chura Mill, built Bharat Khabar news and Smartzon. Into web development, domains, home networking and trekking.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#05060f;--cyan:#22d3ee;--violet:#a78bfa;--gold:#f5c518;--text:#e8eaf6;--muted:#9aa3c7}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden;line-height:1.6}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden;line-height:1.65}
 .bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(60rem 40rem at 15% -10%,rgba(34,211,238,.22),transparent 60%),radial-gradient(50rem 36rem at 90% 10%,rgba(167,139,250,.22),transparent 60%),radial-gradient(46rem 32rem at 50% 110%,rgba(245,197,24,.14),transparent 60%),#05060f}
 .grid{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(140,160,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(140,160,255,.06) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse 90% 70% at 50% 0%,#000 30%,transparent 75%)}
 .orb{position:fixed;border-radius:50%;filter:blur(70px);z-index:-1;opacity:.55;animation:float 14s ease-in-out infinite alternate}
 .o1{width:340px;height:340px;background:#0e7490;top:-120px;left:-80px}
 .o2{width:300px;height:300px;background:#6d28d9;top:20%;right:-120px;animation-delay:-6s}
+.o3{width:260px;height:260px;background:#92600a;bottom:-100px;left:38%;animation-delay:-3s}
 @keyframes float{from{transform:translateY(0) scale(1)}to{transform:translateY(60px) scale(1.12)}}
 .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;flex-wrap:wrap;gap:10px}
 .logo{font-weight:800;letter-spacing:.5px;font-size:1.05rem}.logo span{color:var(--cyan)}
-nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:.95rem;transition:color .25s}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem;transition:color .25s}
 nav a:hover{color:var(--cyan)}
-.hero{text-align:center;padding:72px 0 56px;animation:rise .9s ease both}
+.hero{text-align:center;padding:76px 0 60px;animation:rise .9s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.avatar{width:104px;height:104px;margin:0 auto 22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.6rem;font-weight:900;color:#05060f;background:conic-gradient(from 210deg,var(--cyan),var(--violet),var(--gold),var(--cyan));box-shadow:0 0 46px rgba(34,211,238,.45);animation:pulse 3.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 34px rgba(34,211,238,.35)}50%{box-shadow:0 0 58px rgba(167,139,250,.55)}}
 .badge{display:inline-block;padding:6px 16px;border:1px solid rgba(34,211,238,.45);border-radius:999px;color:var(--cyan);font-size:.82rem;letter-spacing:2px;text-transform:uppercase;background:rgba(34,211,238,.07);backdrop-filter:blur(8px);box-shadow:0 0 24px rgba(34,211,238,.18)}
-h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.08;margin:24px 0 14px;font-weight:900;background:linear-gradient(92deg,#fff 10%,var(--cyan) 45%,var(--violet) 70%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 26px rgba(34,211,238,.25))}
-.sub{color:var(--muted);max-width:640px;margin:0 auto;font-size:1.08rem}
-.sub b{color:var(--text)}
+h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.08;margin:24px 0 12px;font-weight:900;background:linear-gradient(92deg,#fff 10%,var(--cyan) 45%,var(--violet) 70%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 26px rgba(34,211,238,.25))}
+.tagline{font-size:clamp(1.05rem,3vw,1.3rem);color:var(--gold);font-weight:600;margin-bottom:14px}
+.sub{color:var(--muted);max-width:680px;margin:0 auto;font-size:1.07rem}.sub b{color:var(--text)}
 .cta{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .btn{padding:13px 28px;border-radius:14px;text-decoration:none;font-weight:700;transition:transform .25s,box-shadow .25s}
 .btn:hover{transform:translateY(-3px)}
 .primary{background:linear-gradient(92deg,var(--cyan),var(--violet));color:#05060f;box-shadow:0 8px 32px rgba(34,211,238,.35)}
 .ghost{border:1px solid rgba(167,139,250,.5);color:var(--text);background:rgba(255,255,255,.04);backdrop-filter:blur(10px)}
-section{padding:44px 0}
-h2{font-size:1.7rem;margin-bottom:8px}h2 span{color:var(--cyan)}
-.lead{color:var(--muted);margin-bottom:26px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(150,170,255,.18);border-radius:20px;padding:26px;backdrop-filter:blur(14px);transition:transform .3s,border-color .3s,box-shadow .3s;opacity:0;transform:translateY(24px)}
-.card.show{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease,border-color .3s,box-shadow .3s}
-.card:hover{transform:translateY(-6px);border-color:rgba(34,211,238,.55);box-shadow:0 18px 44px rgba(0,0,0,.5),0 0 28px rgba(34,211,238,.16)}
-.icon{font-size:2rem;margin-bottom:12px}
-.card h3{margin-bottom:8px;font-size:1.2rem}
+.stats{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:44px}
+.stat{min-width:150px;padding:18px 22px;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(150,170,255,.18);backdrop-filter:blur(14px)}
+.stat b{display:block;font-size:1.7rem;background:linear-gradient(92deg,var(--cyan),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat small{color:var(--muted)}
+section{padding:48px 0}
+h2{font-size:1.85rem;margin-bottom:8px}h2 span{color:var(--cyan)}
+.lead{color:var(--muted);margin-bottom:26px;max-width:720px}
+.panel{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(150,170,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(14px)}
+.panel p{color:var(--muted);margin-bottom:14px}.panel p:last-child{margin-bottom:0}.panel b{color:var(--text)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(150,170,255,.18);border-radius:20px;padding:26px;backdrop-filter:blur(14px);transition:border-color .3s,box-shadow .3s}
+.reveal{opacity:0;transform:translateY(24px)}
+.reveal.show{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}
+.card:hover{border-color:rgba(34,211,238,.55);box-shadow:0 18px 44px rgba(0,0,0,.5),0 0 28px rgba(34,211,238,.16)}
+.icon{font-size:2.1rem;margin-bottom:12px}
+.card h3{margin-bottom:8px;font-size:1.22rem}
 .card p{color:var(--muted);font-size:.96rem}
 .card a{color:var(--cyan);text-decoration:none;font-weight:600;display:inline-block;margin-top:14px}
 .card a:hover{text-decoration:underline}
+.chip{display:inline-block;margin-top:12px;margin-right:6px;padding:3px 11px;border-radius:999px;font-size:.78rem;color:var(--violet);border:1px solid rgba(167,139,250,.4);background:rgba(167,139,250,.08)}
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.site{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:18px;text-decoration:none;color:var(--text);background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(150,170,255,.18);backdrop-filter:blur(14px);transition:all .3s}
+.site:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.55);box-shadow:0 0 26px rgba(34,211,238,.18)}
+.site .dot{width:11px;height:11px;border-radius:50%;background:#34d399;box-shadow:0 0 12px #34d399;flex:none}
+.site b{display:block}.site small{color:var(--muted)}
 .tags{display:flex;flex-wrap:wrap;gap:12px}
-.tag{padding:9px 18px;border-radius:999px;border:1px solid rgba(167,139,250,.4);background:rgba(167,139,250,.08);backdrop-filter:blur(8px);font-size:.95rem;transition:all .25s}
+.tag{padding:10px 18px;border-radius:999px;border:1px solid rgba(167,139,250,.4);background:rgba(167,139,250,.08);backdrop-filter:blur(8px);font-size:.96rem;transition:all .25s}
 .tag:hover{border-color:var(--gold);color:var(--gold);box-shadow:0 0 20px rgba(245,197,24,.2);transform:translateY(-2px)}
-.social{display:flex;gap:14px;flex-wrap:wrap}
-.social a{flex:1;min-width:200px;text-align:center;padding:20px;border-radius:18px;text-decoration:none;color:var(--text);background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(150,170,255,.18);backdrop-filter:blur(14px);transition:all .3s}
-.social a:hover{transform:translateY(-4px);border-color:rgba(245,197,24,.6);box-shadow:0 0 28px rgba(245,197,24,.18)}
-.social b{display:block;font-size:1.05rem}.social small{color:var(--muted)}
-footer{text-align:center;color:var(--muted);padding:44px 0 34px;border-top:1px solid rgba(150,170,255,.12);margin-top:30px;font-size:.92rem}
+.timeline{position:relative;margin-left:12px;padding-left:34px;border-left:2px solid rgba(34,211,238,.3)}
+.step{position:relative;padding-bottom:30px}
+.step:last-child{padding-bottom:4px}
+.step::before{content:'';position:absolute;left:-44px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--cyan);box-shadow:0 0 16px rgba(34,211,238,.7)}
+.step h3{font-size:1.12rem;margin-bottom:4px}.step h3 span{color:var(--gold);font-size:.88rem;margin-left:8px}
+.step p{color:var(--muted);max-width:700px}
+.social{display:flex;gap:16px;flex-wrap:wrap}
+.social a{flex:1;min-width:220px;text-align:center;padding:28px 20px;border-radius:20px;text-decoration:none;color:var(--text);background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(150,170,255,.2);backdrop-filter:blur(14px);transition:all .3s}
+.social a:hover{transform:translateY(-5px);border-color:rgba(245,197,24,.6);box-shadow:0 0 30px rgba(245,197,24,.2)}
+.social .ic{font-size:2.2rem;display:block;margin-bottom:8px}
+.social b{display:block;font-size:1.12rem}.social small{color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:46px 0 36px;border-top:1px solid rgba(150,170,255,.12);margin-top:34px;font-size:.94rem}
 footer span{color:var(--cyan)}
-@media(max-width:560px){nav a{margin-left:12px}.hero{padding:48px 0 40px}}
+@media(max-width:560px){nav a{margin-left:11px;font-size:.88rem}.hero{padding:50px 0 42px}.panel{padding:22px}}
 </style>
 </head>
 <body>
-<div class="bg"></div><div class="grid"></div><div class="orb o1"></div><div class="orb o2"></div>
+<div class="bg"></div><div class="grid"></div><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 <div class="wrap">
-<nav><div class="logo">munna<span>.indo.dev</span></div><div><a href="#projects">Projects</a><a href="#interests">Interests</a><a href="#connect">Connect</a></div></nav>
+<nav><div class="logo">munna<span>.indo.dev</span></div><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#websites">Websites</a><a href="#journey">Journey</a><a href="#connect">Connect</a></div></nav>
 <header class="hero">
+<div class="avatar">M</div>
 <div class="badge">Parsa · Saran · Bihar</div>
 <h1>Munna Kumar</h1>
-<p class="sub">I run <b>Shivshakti Flour and Chura Mill</b>, built the <b>Bharat Khabar</b> news website, and spend my free time exploring <b>web development, domains and home networking</b> — plus trekking in the Himalayas.</p>
-<div class="cta"><a class="btn primary" href="#projects">View Projects</a><a class="btn ghost" href="#connect">Connect With Me</a></div>
+<p class="tagline">Mill se lekar web tak — banata hoon, chalata hoon, seekhta hoon. 🚀</p>
+<p class="sub">I run <b>Shivshakti Flour and Chura Mill</b>, built the <b>Bharat Khabar</b> news website and <b>Smartzon</b>, and spend my free time exploring <b>web development, domains and home networking</b> — plus trekking in the Himalayas.</p>
+<div class="cta"><a class="btn primary" href="#projects">Mere Projects Dekho →</a><a class="btn ghost" href="#connect">Connect With Me</a></div>
+<div class="stats">
+<div class="stat"><b>4</b><small>Live Websites</small></div>
+<div class="stat"><b>3</b><small>.indo.dev Domains</small></div>
+<div class="stat"><b>3,680 m</b><small>Chandrashila Summit</small></div>
+<div class="stat"><b>24×7</b><small>Curiosity Mode On</small></div>
+</div>
 </header>
+<section id="about">
+<h2>Mere <span>Baare Me</span></h2>
+<p class="lead">Thoda sa parichay — kaam, shauk aur sapne.</p>
+<div class="panel reveal">
+<p>Namaste! Main <b>Munna Kumar</b>, <b>Parsa, Saran (Bihar)</b> se hoon. Din me main <b>Shivshakti Flour and Chura Mill</b> chalata hoon — aata aur chura ki quality, graahakon ka bharosa, yahi meri pehchan hai. Mill ke kaam ne mujhe sikhaya ki mehnat aur imaandari se hi koi cheez lambi chalti hai.</p>
+<p>Kaam ke baad mera doosra jahaan hai <b>internet</b>. Mujhe websites banana, domains aur DNS ke saath experiment karna, aur ghar ka network khud setup karna bahut pasand hai. Isi shauk se <b>Bharat Khabar</b> news website, <b>Smartzon</b> aur ye portfolio site bani. Har nayi website ke saath kuch naya seekhne ko milta hai — design, hosting, SEO, sab kuch.</p>
+<p>Aur jab pahad bulate hain, to main nikal padta hoon <b>trekking</b> par. <b>Tungnath</b> (duniya ka sabse uncha Shiv mandir) aur <b>Chandrashila</b> ki choti tak ka safar mere liye sirf ghumna nahi, khud ko parakhna hai. Bihar ki mitti se Himalaya ki barf tak — yahi mera safar hai.</p>
+</div>
+</section>
 <section id="projects">
 <h2>My <span>Projects</span></h2>
-<p class="lead">Things I have built and run on the web.</p>
+<p class="lead">Things I have built and run on the web — har project, ek nayi seekh.</p>
 <div class="cards">
-<div class="card"><div class="icon">📰</div><h3>Bharat Khabar</h3><p>A Hindi news website I built to bring fast, clean digital news to readers.</p><a href="https://india.pc.ci" target="_blank" rel="noopener">india.pc.ci →</a></div>
-<div class="card"><div class="icon">🌾</div><h3>Shivshakti Flour &amp; Chura Mill</h3><p>Our family mill in Parsa, Saran — quality flour and chura, now with its own home on the web.</p><a href="https://shivshakti.cv" target="_blank" rel="noopener">shivshakti.cv →</a></div>
-<div class="card"><div class="icon">🛒</div><h3>Smartzon</h3><p>A commerce project I am building and experimenting with as I learn modern web development.</p></div>
+<div class="card reveal"><div class="icon">📰</div><h3>Bharat Khabar</h3><p>Meri Hindi news website — roz ki market, IPO aur share bazaar ki khabar, saaf-suthre black-gold design me, mobile par tez aur aasan.</p><span class="chip">Digital News</span><span class="chip">Market &amp; IPO</span><br><a href="https://india.pc.ci" target="_blank" rel="noopener">india.pc.ci →</a></div>
+<div class="card reveal"><div class="icon">🌾</div><h3>Shivshakti Flour &amp; Chura Mill</h3><p>Parsa, Saran me hamari mill — quality aata aur chura, graahakon ke bharose ke saath. Ab mill ka apna ghar internet par bhi hai.</p><span class="chip">Family Business</span><span class="chip">Parsa, Bihar</span><br><a href="https://shivshakti.cv" target="_blank" rel="noopener">shivshakti.cv →</a></div>
+<div class="card reveal"><div class="icon">🛒</div><h3>Smartzon</h3><p>Mera commerce project — online shopping ka experience banana aur modern web development seekhna, dono ek saath.</p><span class="chip">E-commerce</span><span class="chip">Experiment</span><br><a href="https://smartzon.my.id" target="_blank" rel="noopener">smartzon.my.id →</a></div>
+<div class="card reveal"><div class="icon">✨</div><h3>munna.indo.dev</h3><p>Yehi portfolio website — futuristic dark-neon design, GitHub Pages par hosted, apne khud ke .indo.dev domain ke saath.</p><span class="chip">Portfolio</span><span class="chip">GitHub Pages</span><br><a href="https://munna.indo.dev">munna.indo.dev →</a></div>
+</div>
+</section>
+<section id="websites">
+<h2>Meri <span>Websites</span></h2>
+<p class="lead">Mere saare live domains — sab par hara signal, sab chal rahe hain.</p>
+<div class="sites">
+<a class="site reveal" href="https://india.pc.ci" target="_blank" rel="noopener"><span class="dot"></span><span><b>india.pc.ci</b><small>Bharat Khabar — News</small></span></a>
+<a class="site reveal" href="https://shivshakti.cv" target="_blank" rel="noopener"><span class="dot"></span><span><b>shivshakti.cv</b><small>Shivshakti Flour &amp; Chura Mill</small></span></a>
+<a class="site reveal" href="https://smartzon.my.id" target="_blank" rel="noopener"><span class="dot"></span><span><b>smartzon.my.id</b><small>Smartzon — Commerce</small></span></a>
+<a class="site reveal" href="https://munna.indo.dev"><span class="dot"></span><span><b>munna.indo.dev</b><small>Mera Portfolio — Yehi Site</small></span></a>
 </div>
 </section>
 <section id="interests">
-<h2>Things I <span>Love</span></h2>
+<h2>Interests &amp; <span>Skills</span></h2>
 <p class="lead">Curiosity keeps the servers — and the legs — running.</p>
 <div class="tags">
-<span class="tag">💻 Web Development</span><span class="tag">🌐 Domains &amp; DNS</span><span class="tag">🏠 Home Networking</span><span class="tag">🥾 Trekking</span><span class="tag">🛕 Tungnath</span><span class="tag">🏔️ Chandrashila</span><span class="tag">📰 Digital News</span>
+<span class="tag">💻 Web Development</span><span class="tag">🌐 Domains &amp; DNS</span><span class="tag">🏠 Home Networking</span><span class="tag">📡 OpenWrt</span><span class="tag">🔗 Tailscale</span><span class="tag">🥾 Trekking</span><span class="tag">🛕 Tungnath</span><span class="tag">🏔️ Chandrashila</span><span class="tag">📰 Digital News</span><span class="tag">🎬 Short-form Video</span><span class="tag">🔍 SEO &amp; Search Console</span><span class="tag">🐙 GitHub Pages</span>
+</div>
+</section>
+<section id="journey">
+<h2>Mera <span>Safar</span></h2>
+<p class="lead">Mill ki chakki se Himalaya ki choti tak — kuch khaas padaav.</p>
+<div class="timeline">
+<div class="step reveal"><h3>🌾 Mill Ka Kaam <span>Parsa, Saran</span></h3><p>Shivshakti Flour and Chura Mill ki zimmedari sambhali. Roz ka kaam, graahak aur quality — yahin se seekha ki bharosa hi sabse badi poonji hai.</p></div>
+<div class="step reveal"><h3>💻 Websites Banana Shuru <span>Internet ki duniya</span></h3><p>Domains, hosting aur web design me dilchaspi badhi. Pehli websites banayi, galtiyan ki, seekha — aur har site pehle se behtar hoti gayi.</p></div>
+<div class="step reveal"><h3>📰 Bharat Khabar <span>india.pc.ci</span></h3><p>Apni Hindi news website launch ki — market aur IPO ki roz ki khabar ke saath. Google Search Console, SEO aur analytics samajhna yahin se shuru hua.</p></div>
+<div class="step reveal"><h3>🏔️ Tungnath – Chandrashila Trek <span>Himalaya</span></h3><p>Duniya ke sabse unche Shiv mandir Tungnath ke darshan aur Chandrashila (3,680 m) ki choti tak trek. Upar se dikhne wala nazara zindagi bhar yaad rahega.</p></div>
+<div class="step reveal"><h3>✨ munna.indo.dev <span>Aaj</span></h3><p>Apna khud ka .indo.dev domain, GitHub Pages par ye futuristic portfolio — aur safar abhi jaari hai. Agla padaav, kuch aur bada!</p></div>
 </div>
 </section>
 <section id="connect">
 <h2>Let's <span>Connect</span></h2>
-<p class="lead">Find me around the internet.</p>
+<p class="lead">Find me around the internet — baat karne me hamesha khushi hogi.</p>
 <div class="social">
-<a href="https://instagram.com/munnagupta.exe" target="_blank" rel="noopener"><b>📸 Instagram</b><small>@munnagupta.exe</small></a>
-<a href="https://x.com/munnagupta_exe" target="_blank" rel="noopener"><b>𝕏 X (Twitter)</b><small>@munnagupta_exe</small></a>
-<a href="https://github.com/munnakrx" target="_blank" rel="noopener"><b>🐙 GitHub</b><small>@munnakrx</small></a>
+<a class="reveal" href="https://instagram.com/munnagupta.exe" target="_blank" rel="noopener"><span class="ic">📸</span><b>Instagram</b><small>@munnagupta.exe</small></a>
+<a class="reveal" href="https://x.com/munnagupta_exe" target="_blank" rel="noopener"><span class="ic">𝕏</span><b>X (Twitter)</b><small>@munnagupta_exe</small></a>
+<a class="reveal" href="https://github.com/munnakrx" target="_blank" rel="noopener"><span class="ic">🐙</span><b>GitHub</b><small>@munnakrx</small></a>
 </div>
 </section>
-<footer>© <span id="y"></span> Munna Kumar · <span>munna.indo.dev</span> · Built with ❤️ in Bihar</footer>
+<footer>© <span id="y"></span> Munna Kumar · <span>munna.indo.dev</span><br>Parsa, Bihar se ❤️ ke saath banaya gaya · Mill se web tak ka safar jaari hai</footer>
 </div>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});
-document.querySelectorAll('.card').forEach(c=>io.observe(c));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(c=>io.observe(c));
 </script>
 </body>
 </html>
