@@ -44,7 +44,7 @@ nav a:active{transform:scale(.93)}
 /* Elastic glass buttons */
 .btn{border-radius:999px!important;overflow:hidden;transition:transform .5s var(--spring),box-shadow .35s ease,filter .25s ease;will-change:transform}
 .btn.primary{background:linear-gradient(135deg,rgba(45,212,191,.62),rgba(56,189,248,.50) 48%,rgba(167,139,250,.58))!important;color:#02101d!important;font-weight:800;text-shadow:0 1px 0 rgba(255,255,255,.35)}
-.btn:hover{transform:translateY(-3px) scale(1.045);filter:brightness(1.10) saturate(1.12)}
+.btn.primary::before{opacity:.32}.btn:hover{transform:translateY(-3px) scale(1.045);filter:brightness(1.10) saturate(1.12)}
 .btn:active{transform:translateY(0) scale(.92);transition-duration:.12s}
 .btn:focus-visible,nav a:focus-visible,.site:focus-visible,.social a:focus-visible{outline:3px solid rgba(125,211,252,.9);outline-offset:3px}
 /* Cards, panels, stats, sites */
