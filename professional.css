@@ -1,0 +1,99 @@
+/* Professional redesign for munna.indo.dev
+   Restored from backup/pre-liquid-glass-2027-01-02, then restyled.
+   Clean, subtle, no glass effects. Content/functionality unchanged. */
+:root{
+  --ink:#111827;--body:#374151;--muted:#6b7280;--line:#e5e7eb;
+  --accent:#0f766e;--accent-dark:#115e59;--surface:#ffffff;--page:#f7f8fa;
+}
+*{text-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--page)!important;color:var(--body)!important;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif!important;
+  font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+/* Remove decorative neon background layers */
+.bg,.grid-bg,.orb,.glow,.aurora{display:none!important}
+.wrap{max-width:1020px!important;margin:0 auto;padding:0 24px!important}
+/* Header / logo */
+.anim-logo{padding:36px 0 8px!important;text-align:center}
+.anim-logo .big,.anim-logo h1,.logo{font-size:2.1rem!important;font-weight:800;letter-spacing:-.02em;
+  color:var(--ink)!important;background:none!important;-webkit-text-fill-color:var(--ink)!important}
+.anim-logo .small,.anim-logo .domain,.anim-logo p{color:var(--muted)!important;letter-spacing:.18em}
+/* Clean sticky navigation */
+nav{position:sticky!important;top:0;z-index:100;display:flex;justify-content:center;flex-wrap:wrap;gap:4px;
+  background:var(--surface)!important;border:1px solid var(--line);border-radius:12px;
+  padding:8px!important;margin:16px 0 0;box-shadow:0 1px 3px rgba(16,24,40,.06)}
+nav a{color:var(--body)!important;margin:0!important;padding:8px 16px;border-radius:8px;
+  font-weight:500;font-size:.98rem;text-decoration:none;transition:background .18s ease,color .18s ease}
+nav a:hover{background:#eef4f3;color:var(--accent-dark)!important}
+nav a:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid rgba(15,118,110,.45);outline-offset:2px}
+/* Hero */
+.hero,header.hero{padding:56px 0 40px!important;text-align:center}
+.avatar{box-shadow:none!important;border:3px solid #fff;outline:1px solid var(--line)}
+.badge{display:inline-block;background:#ecfdf5!important;color:#065f46!important;
+  border:1px solid #a7f3d0!important;border-radius:999px;padding:5px 14px;
+  font-size:.8rem;font-weight:600;letter-spacing:.12em}
+h1{color:var(--ink)!important;background:none!important;-webkit-text-fill-color:var(--ink)!important;
+  font-size:clamp(2.4rem,6vw,3.6rem)!important;font-weight:800;letter-spacing:-.03em;line-height:1.12;margin:.35em 0 .25em}
+h2{color:var(--ink)!important;background:none!important;-webkit-text-fill-color:var(--ink)!important;
+  font-size:clamp(1.7rem,4vw,2.3rem)!important;font-weight:750;letter-spacing:-.02em;line-height:1.2;margin:0 0 .4em}
+h2 span,h1 span{color:var(--accent)!important;background:none!important;-webkit-text-fill-color:var(--accent)!important}
+h3{color:var(--ink)!important;font-size:1.18rem;font-weight:700;letter-spacing:-.01em}
+p{color:#4b5563;line-height:1.7}
+.hero p{max-width:680px;margin-left:auto;margin-right:auto}
+.tagline,.hero .lead{color:var(--accent-dark)!important;font-weight:600}
+/* Buttons: solid, subtle */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px!important;
+  padding:12px 24px!important;font-weight:600;font-size:1rem;text-decoration:none;box-shadow:none!important;
+  transition:background .18s ease,border-color .18s ease,color .18s ease,transform .15s ease}
+.btn.primary{background:var(--accent)!important;color:#fff!important;border:1px solid var(--accent)!important}
+.btn.primary:hover{background:var(--accent-dark)!important;transform:translateY(-1px)}
+.btn.ghost,.btn:not(.primary){background:var(--surface)!important;color:var(--ink)!important;border:1px solid #d1d5db!important}
+.btn.ghost:hover,.btn:not(.primary):hover{border-color:#9ca3af!important;background:#f9fafb!important;transform:translateY(-1px)}
+/* Sections and cards: flat white, hairline borders */
+section{padding:52px 0!important}
+.card,.panel,.stat,.site,.social a{background:var(--surface)!important;border:1px solid var(--line)!important;
+  border-radius:14px!important;box-shadow:0 1px 3px rgba(16,24,40,.06)!important;color:var(--body)!important;
+  transition:border-color .18s ease,box-shadow .18s ease,transform .15s ease}
+.card,.panel{padding:26px!important}
+.card:hover,.site:hover,.social a:hover{border-color:#cbd5e1!important;
+  box-shadow:0 6px 18px rgba(16,24,40,.08)!important;transform:translateY(-2px)}
+.card p,.panel p,.site p{color:#4b5563}
+.stat{padding:22px 16px!important;text-align:center}
+.stat>*:first-child{color:var(--accent)!important;font-weight:800}
+.stat>*:last-child{color:var(--muted)!important;font-size:.92rem}
+.site{padding:18px 20px!important;text-decoration:none}
+.site .dot{background:#22c55e!important;box-shadow:none!important}
+a{color:var(--accent)}
+.card a,.site a{font-weight:600;text-decoration:none}
+.card a:hover,.site a:hover{text-decoration:underline}
+/* Tags / chips */
+.tag,.chip{background:#f3f4f6!important;color:var(--body)!important;border:1px solid var(--line)!important;
+  border-radius:999px!important;padding:5px 13px;font-size:.88rem;font-weight:500;box-shadow:none!important}
+/* Timeline / journey */
+.timeline,.journey{border-color:var(--line)!important}
+.tl-item,.timeline>*{border-color:var(--line)!important}
+/* Social / connect */
+.social a{padding:16px 20px!important;text-decoration:none;font-weight:600;color:var(--ink)!important}
+footer{color:var(--muted)!important;border-top:1px solid var(--line);padding:32px 0 44px!important;
+  text-align:center;font-size:.95rem;background:transparent!important}
+footer a{color:var(--accent)}
+/* Mobile */
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px!important}
+  .anim-logo{padding:26px 0 4px!important}
+  nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;border-radius:10px}
+  nav::-webkit-scrollbar{display:none}
+  nav a{padding:9px 13px;white-space:nowrap}
+  .hero,header.hero{padding:40px 0 30px!important}
+  section{padding:38px 0!important}
+  .btn{min-height:48px;width:100%;max-width:340px}
+  .card,.panel{padding:20px!important}
+  .stats{grid-template-columns:repeat(2,1fr)!important}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn,.card,.site,.social a,nav a{transition:none!important}
+  .btn:hover,.card:hover,.site:hover,.social a:hover{transform:none}
+}
