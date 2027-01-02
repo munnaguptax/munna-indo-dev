@@ -11,7 +11,7 @@ body{background:var(--page)!important;color:var(--body)!important;
   font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif!important;
   font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
 /* Remove decorative neon background layers */
-.bg,.grid-bg,.orb,.glow,.aurora{display:none!important}
+.bg,.grid,.grid-bg,.orb,.glow,.aurora{display:none!important}
 .wrap{max-width:1020px!important;margin:0 auto;padding:0 24px!important}
 /* Header / logo */
 .anim-logo{padding:36px 0 8px!important;text-align:center}
@@ -92,7 +92,7 @@ footer a{color:var(--accent)}
   .card,.panel{padding:20px!important}
   .stats{grid-template-columns:repeat(2,1fr)!important}
 }
-@media (prefers-reduced-motion:reduce){
+b,strong{color:var(--ink)}.sub,.lead,.step p,.site small,.social small{color:#4b5563!important}.stat b{background:none!important;-webkit-text-fill-color:var(--accent)!important}.step::before{background:var(--accent)!important;box-shadow:none!important}.step h3 span{color:var(--muted)!important}.tag:hover{color:var(--accent-dark)!important;border-color:#99f6e4!important;box-shadow:none!important}footer span{color:var(--accent)!important}#intro{background:#fff!important}@media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .btn,.card,.site,.social a,nav a{transition:none!important}
   .btn:hover,.card:hover,.site:hover,.social a:hover{transform:none}
