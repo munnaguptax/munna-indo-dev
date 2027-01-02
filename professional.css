@@ -92,7 +92,7 @@ footer a{color:var(--accent)}
   .card,.panel{padding:20px!important}
   .stats{grid-template-columns:repeat(2,1fr)!important}
 }
-b,strong{color:var(--ink)}.sub,.lead,.step p,.site small,.social small{color:#4b5563!important}.stat b{background:none!important;-webkit-text-fill-color:var(--accent)!important}.step::before{background:var(--accent)!important;box-shadow:none!important}.step h3 span{color:var(--muted)!important}.tag:hover{color:var(--accent-dark)!important;border-color:#99f6e4!important;box-shadow:none!important}footer span{color:var(--accent)!important}#intro{background:#fff!important}@media (prefers-reduced-motion:reduce){
+b,strong{color:var(--ink)!important}.card a{color:var(--accent)!important}.sub,.lead,.step p,.site small,.social small{color:#4b5563!important}.stat b{background:none!important;-webkit-text-fill-color:var(--accent)!important}.step::before{background:var(--accent)!important;box-shadow:none!important}.step h3 span{color:var(--muted)!important}.tag:hover{color:var(--accent-dark)!important;border-color:#99f6e4!important;box-shadow:none!important}footer span{color:var(--accent)!important}#intro{background:#fff!important}@media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .btn,.card,.site,.social a,nav a{transition:none!important}
   .btn:hover,.card:hover,.site:hover,.social a:hover{transform:none}
